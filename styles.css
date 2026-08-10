@@ -14,8 +14,8 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  /* Replaced existing background with a nature GIF */
-  background-image: url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWZ3d3ZqNW41eG5wdXNreTcwZzU4YXJiaHJ5dXZucnJuMjJ1ajczOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kvrN0G2fBqFv1sI9xN/giphy.gif'); /* Example placeholder for a nature GIF (a generic nature animation). Replace this URL with your desired GIF. */
+  /* Replaced existing background with a nature GIF relating to global warming */
+  background-image: url('https://media.giphy.com/media/l4pT0F2Tf66JvJc80/giphy.gif'); /* Example placeholder for a melting ice GIF. Replace this URL with your desired GIF. */
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
