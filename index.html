@@ -3,22 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A new website created with MK-AI." />
-    <title>Newsite</title>
+    <meta name="description" content="EcoPulse: Real-time climate data and global warming news." />
+    <title>EcoPulse | Climate Action Now</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <main class="shell">
-      <nav class="nav"><a class="brand" href="#">Newsite</a><a class="nav-link" href="#contact">Start a conversation <span>↗</span></a></nav>
-      <section class="hero">
-        <p class="eyebrow">Built for what comes next</p>
-        <h1>Newsite<span>.</span></h1>
-        <p class="lede">A new website created with MK-AI.</p>
-        <a class="button" href="#contact">Explore the work <span>↓</span></a>
+      <nav class="nav">
+        <a class="brand" href="#">EcoPulse<span>.</span></a>
+        <div class="nav-links">
+          <a href="#news">News Feed</a>
+          <a href="#auth" class="nav-btn">Join the Movement</a>
+        </div>
+      </nav>
+
+      <section class="hero animate-fade-in">
+        <p class="eyebrow">The planet is changing</p>
+        <h1>Our world is <span>warming.</span></h1>
+        <p class="lede">Tracking the global climate crisis through data, real-time news, and collective action. It's not too late to change the narrative.</p>
+        <div class="hero-actions">
+          <a class="button" href="#news">Latest Updates <span>↓</span></a>
+          <a class="button secondary" href="#auth">Member Login</a>
+        </div>
       </section>
-      <section class="statement"><p>A cool global warming site with feeds/news and a login/sign up. With cool animations</p></section>
-      <section class="contact" id="contact"><p class="eyebrow">Next step</p><h2>Let’s make something<br /><em>worth returning to.</em></h2><a class="button" href="mailto:hello@example.com">hello@example.com <span>↗</span></a></section>
-      <footer><span>© 2026 Newsite</span><span>Created with MK-AI</span></footer>
+
+      <section class="news-feed" id="news">
+        <h2 class="section-title">Climate <em>Intelligence</em></h2>
+        <div class="news-grid">
+          <article class="news-card">
+            <span class="tag">Arctic</span>
+            <h3>Glacial retreat reaches record speeds in 2025</h3>
+            <p>New satellite imagery shows a 15% increase in ice shelf fragmentation compared to last decade.</p>
+            <a href="#">Read More →</a>
+          </article>
+          <article class="news-card">
+            <span class="tag">Policy</span>
+            <h3>Renewable transition: The 1.5°C goal</h3>
+            <p>Global leaders meet to discuss the accelerated phase-out of fossil fuel subsidies.</p>
+            <a href="#">Read More →</a>
+          </article>
+          <article class="news-card">
+            <span class="tag">Ocean</span>
+            <h3>Coral bleaching events hit the Southern Hemisphere</h3>
+            <p>Rising sea temperatures are threatening 40% of the Great Barrier Reef's remaining biodiversity.</p>
+            <a href="#">Read More →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="auth-section" id="auth">
+        <div class="auth-container">
+          <div class="auth-box">
+            <h2>Join us</h2>
+            <p>Create an account to track your local impact and receive alerts.</p>
+            <form onsubmit="return false">
+              <input type="email" placeholder="Email address" />
+              <input type="password" placeholder="Create password" />
+              <button class="button">Sign Up</button>
+            </form>
+          </div>
+          <div class="auth-box divider">
+            <h2>Welcome back</h2>
+            <p>Access your dashboard and climate feeds.</p>
+            <form onsubmit="return false">
+              <input type="email" placeholder="Email address" />
+              <input type="password" placeholder="Password" />
+              <button class="button secondary">Login</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>© 2026 EcoPulse Initiative</span>
+        <div class="footer-links">
+          <a href="#">Data Sources</a>
+          <a href="#">Privacy</a>
+        </div>
+      </footer>
     </main>
   </body>
 </html>
