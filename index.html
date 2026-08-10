@@ -29,7 +29,7 @@
 
       <section class="news-feed" id="news">
         <h2 class="section-title">Climate <em>Intelligence</em></h2>
-        <div class="news-grid">
+        <div class="news-grid" id="newsGrid">
           <article class="news-card">
             <span class="tag">Arctic</span>
             <h3>Glacial retreat reaches record speeds in 2025</h3>
@@ -49,6 +49,9 @@
             <a href="#">Read More →</a>
           </article>
         </div>
+        <div class="news-actions" style="margin-top: 40px; text-align: center;">
+            <a class="button secondary" id="loadMoreNews" href="#">Load More News</a>
+        </div>
       </section>
 
       <section class="auth-section" id="auth">
@@ -56,19 +59,19 @@
           <div class="auth-box">
             <h2>Join us</h2>
             <p>Create an account to track your local impact and receive alerts.</p>
-            <form onsubmit="return false">
-              <input type="email" placeholder="Email address" />
-              <input type="password" placeholder="Create password" />
-              <button class="button">Sign Up</button>
+            <form id="signupForm">
+              <input type="email" id="signupEmail" placeholder="Email address" required />
+              <input type="password" id="signupPassword" placeholder="Create password" required />
+              <button class="button" type="submit">Sign Up</button>
             </form>
           </div>
           <div class="auth-box divider">
             <h2>Welcome back</h2>
             <p>Access your dashboard and climate feeds.</p>
-            <form onsubmit="return false">
-              <input type="email" placeholder="Email address" />
-              <input type="password" placeholder="Password" />
-              <button class="button secondary">Login</button>
+            <form id="loginForm">
+              <input type="email" id="loginEmail" placeholder="Email address" required />
+              <input type="password" id="loginPassword" placeholder="Password" required />
+              <button class="button secondary" type="submit">Login</button>
             </form>
           </div>
         </div>
@@ -82,5 +85,6 @@
         </div>
       </footer>
     </main>
+    <script src="./script.js" defer></script>
   </body>
 </html>
